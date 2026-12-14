@@ -1,0 +1,4 @@
+[core]
+    remote = archive
+['remote "archive"']
+    url = ../../dvc-storage
