@@ -1,0 +1,7 @@
+pandas==2.2.3
+numpy==2.3.5
+matplotlib==3.10.8
+ipython==9.19.1
+ipykernel==7.4.0
+jupyterlab==4.6.7
+dvc==3.67.1
